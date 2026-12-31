@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edaarena"
+version = "1.0"
+description = "Run EDA Arena tasks in local Docker containers"
+requires-python = ">=3.10"
+dependencies = [
+    "PyYAML>=6",
+    "python-dotenv>=1",
+    "huggingface-hub>=0.24",
+    "mini-swe-agent==2.4.6",
+]
+
+[project.scripts]
+edaarena = "edaarena.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
