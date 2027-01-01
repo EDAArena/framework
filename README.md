@@ -1,8 +1,15 @@
 # EDA Arena Framework
 
-[Benchmark](https://github.com/EDAArena/benchmark) · [Leaderboard](https://github.com/EDAArena/benchmark/blob/main/LEADERBOARD.md) · [Tasks](https://github.com/EDAArena/benchmark/tree/main/tasks) · [Scoring](https://github.com/EDAArena/benchmark/blob/main/SCORING.md) · [Website](https://edaarena.ai/)
+[EDA Arena benchmark](https://github.com/EDAArena/benchmark) · [Leaderboard](https://edaarena.ai/) · [Tasks](https://github.com/EDAArena/benchmark/tree/main/tasks) · [Scoring](https://github.com/EDAArena/benchmark/blob/main/SCORING.md) · [Datasets](https://github.com/EDAArena/benchmark#datasets)
 
-Run a coding agent or evaluate an existing EDA solver in local Docker containers. The benchmark repository supplies the tasks, judges, reference measurements and environment locks.
+Use the EDA Arena command line to reproduce scores, inspect an agent's work or test a new chip design algorithm. The benchmark repository supplies the task statements, judges, reference measurements and environment locks.
+
+| Goal | Start here |
+| --- | --- |
+| Recompute the rankings from recorded measurements | [Reproduce published results](#reproduce-published-results) |
+| Inspect a trajectory or replay a saved solution | [Download a run](#reproduce-published-results) · [Replay](#resume-replay-and-compare) |
+| Test a solver you already have | [Evaluate a program](#evaluate-a-program) |
+| Develop a solver with Mini-SWE-Agent | [Run a task](#run-a-task) |
 
 ## Install
 
@@ -85,3 +92,7 @@ edaarena replay ispd2026_bns aes_cipher_top runs/answer --submission runs/delive
 ```
 
 `leaderboard` verifies each run against the edition and recomputes scores from the recorded measurements. Supply one complete result per model and task. The comparison uses the tasks completed by every model in the selection. [Scoring rules](https://github.com/EDAArena/benchmark/blob/main/SCORING.md)
+
+## Citation and license
+
+Please cite the EDA Arena edition used for your experiment. EDA Arena contributors license the original framework code under MIT and their documentation under CC BY 4.0. The task packages, tools and submitted programs have their own terms. [Cite EDA Arena](https://github.com/EDAArena/benchmark#citation) · [MIT license](LICENSE) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Sources and terms](https://github.com/EDAArena/benchmark/blob/main/NOTICE.md)
