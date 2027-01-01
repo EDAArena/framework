@@ -1,8 +1,14 @@
+<p align="center">
+  <a href="https://edaarena.ai/"><img src="https://raw.githubusercontent.com/EDAArena/benchmark/main/assets/wordmark.png" width="300" alt="EDA Arena: AI coding agents for chip design"></a>
+</p>
+
 # EDA Arena Framework
+
+**Put your coding agent, or your own solver, to the test on 42 real chip design problems.** Everything runs in local Docker containers, with the same judges and scoring as the [public leaderboard](https://edaarena.ai/).
 
 [EDA Arena benchmark](https://github.com/EDAArena/benchmark) · [Leaderboard](https://edaarena.ai/) · [Tasks](https://github.com/EDAArena/benchmark/tree/main/tasks) · [Scoring](https://github.com/EDAArena/benchmark/blob/main/SCORING.md) · [Datasets](https://github.com/EDAArena/benchmark#datasets)
 
-Use the EDA Arena command line to reproduce scores, inspect an agent's work or test a new chip design algorithm. The benchmark repository supplies the task statements, judges, reference measurements and environment locks.
+Use the `edaarena` command line to reproduce scores, inspect an agent's work or test a new chip design algorithm. The benchmark repository supplies the task statements, judges, reference measurements and environment locks.
 
 | Goal | Start here |
 | --- | --- |
