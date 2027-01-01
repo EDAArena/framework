@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://edaarena.ai/"><img src="https://raw.githubusercontent.com/EDAArena/benchmark/main/assets/wordmark.png" width="300" alt="EDA Arena: AI coding agents for chip design"></a>
+  <a href="https://edaarena.ai/"><img src="assets/wordmark.png" width="300" alt="EDA Arena: AI coding agents for chip design"></a>
 </p>
 
 # EDA Arena Framework
@@ -98,6 +98,10 @@ edaarena replay ispd2026_bns aes_cipher_top runs/answer --submission runs/delive
 ```
 
 `leaderboard` verifies each run against the edition and recomputes scores from the recorded measurements. Supply one complete result per model and task. The comparison uses the tasks completed by every model in the selection. [Scoring rules](https://github.com/EDAArena/benchmark/blob/main/SCORING.md)
+
+## Contact
+
+Have a question, a task to suggest or a stronger public result for an existing task? [Open a GitHub issue](https://github.com/EDAArena/benchmark/issues). It is also the place to report an error.
 
 ## Citation and license
 
