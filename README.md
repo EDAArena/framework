@@ -4,7 +4,7 @@
 
 # EDA Arena Framework
 
-**Put your coding agent, or your own solver, to the test on 42 real chip design problems.** Everything runs in local Docker containers, with the same judges and scoring as the [public leaderboard](https://edaarena.ai/).
+**Put your coding agent, or your own solver, to the test on real chip design problems.** Everything runs in local Docker containers, with the same judges and scoring as the [public leaderboard](https://edaarena.ai/).
 
 [EDA Arena benchmark](https://github.com/EDAArena/benchmark) · [Leaderboard](https://edaarena.ai/) · [Tasks](https://github.com/EDAArena/benchmark/tree/main/tasks) · [Scoring](https://github.com/EDAArena/benchmark/blob/main/SCORING.md) · [Datasets](https://github.com/EDAArena/benchmark#datasets)
 
