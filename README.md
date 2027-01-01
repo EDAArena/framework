@@ -37,7 +37,7 @@ The framework reads task definitions from `BENCHMARK_DIR` and looks for local da
 
 ## Reproduce published results
 
-`edaarena leaderboard` reads the benchmark checkout and recomputes scores from the study measurements. It works offline without Docker or model credentials. Use `edaarena delivery` with `--download` to fetch and verify a single ZIP at the indexed revision. For offline access, place the `edaarena-results` dataset under `ARTIFACTS_DIR` or supply the ZIP with `--archive`. Use a new directory with `--extract`. [Study and delivery index](https://github.com/EDAArena/benchmark/tree/main/evaluations/initial) · [Dataset](https://huggingface.co/datasets/tsbthu/edaarena-results)
+`edaarena leaderboard` reads the benchmark checkout and recomputes scores from the study measurements. It works offline without Docker or model credentials. Use `edaarena delivery` with `--download` to fetch and verify a single ZIP at the indexed revision. For offline access, place the `edaarena-results` dataset under `ARTIFACTS_DIR` or supply the ZIP with `--archive`. Use a new directory with `--extract`. [Study and delivery index](https://github.com/EDAArena/benchmark/tree/main/evaluations/initial) · [Dataset](https://huggingface.co/datasets/EDAArena/edaarena-results)
 
 ```sh
 edaarena leaderboard
